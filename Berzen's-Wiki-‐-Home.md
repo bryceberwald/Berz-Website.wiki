@@ -24,8 +24,10 @@
 
 ### Thanks for reading our wiki page!
 
-Contact Email  :  staff@berz.io
-Contact Email  :  support@berz.io
-Contact Email  :  developer@berz.io
-
-Main Website: https://www.berz.io/
+> Contact Email  :  staff@berz.io
+>
+> Contact Email  :  support@berz.io
+>
+> Contact Email  :  developer@berz.io
+>
+> Main Website: https://www.berz.io/
